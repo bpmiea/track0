@@ -1,16 +1,36 @@
-![空音轨封面](cover.jpg)
+<div align="center">
 
-# 空音轨
+<img src="cover.jpg" alt="空音轨封面" width="420" />
 
-本仓库内容采用 **CC BY 4.0** 协议发布：您可自由复制、分发、改编及用于商业用途，但须保留署名、附上协议链接并说明是否作了修改，且不得附加额外限制（具体条款以下方原文为准）。
+<p><sub>《空音轨》封面《空のトラック》，创作者：睦月夕</sub></p>
 
-作者：睦月夕  
-出处：https://github.com/bpmiea/track0
+<h1>空音轨</h1>
 
-**免责声明**：本作品为虚构故事，文中人物、情节、机构及事件均属虚构，与现实无关，如有雷同纯属巧合；文中提及的第三方角色、商标及名称等相关权利归其各自权利人所有。
+<p><em>无歌词独唱</em></p>
+
+</div>
 
 ---
 
+## 版权与署名
+
+本仓库内容采用 **CC BY 4.0** 协议发布：您可自由复制、分发、改编及用于商业用途，但须保留署名、附上协议链接并说明是否作了修改，且不得附加额外限制（具体条款以下方原文为准）。
+
+- **作者**：睦月夕
+- **出处**：<https://github.com/bpmiea/track0>
+
+> **免责声明**：本作品为虚构故事，文中人物、情节、机构及事件均属虚构，与现实无关，如有雷同纯属巧合；文中提及的第三方角色、商标及名称等相关权利归其各自权利人所有。
+
+## 作品原案
+
+- [《空音轨》原案（original_story.md）](original_story.md)
+
+---
+
+<details>
+<summary><strong>CC BY 4.0 协议原文（Attribution 4.0 International）</strong></summary>
+
+```text
 Attribution 4.0 International
 
 =======================================================================
@@ -406,4 +426,7 @@ the avoidance of doubt, this paragraph does not form part of the public
 licenses.
 
 Creative Commons may be contacted at creativecommons.org.
+```
+
+</details>
 
